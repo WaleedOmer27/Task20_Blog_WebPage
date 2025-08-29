@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WebBlog</title>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="nav-bar">
+    <div class="nav-content">
+      <img src="img/log.png" alt="Logo" />
+      <div class="hamburger" id="hamburger">&#9776;</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero / Featured -->
+  <header class="hero" id="hero" data-aos="fade-in">
+    <h1>Welcome to WebBlog</h1>
+    <p>Your source for insights on life, society, and creativity</p>
+  </header>
+
+  <!-- Featured Post -->
+  <section class="featured" id="featured" data-aos="fade-up">
+    <img src="img/b1.jpg" alt="Featured Post">
+    <div class="featured-text">
+      <h2>Feminism and Modern Society</h2>
+      <p>An in-depth analysis of how feminism is reshaping culture and daily life across the world.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <!-- Blog Grid -->
+    <section class="article-grid" id="articles">
+      <h2 data-aos="fade-up">Latest Articles</h2>
+
+      <!-- Filter Buttons -->
+      <div class="filters" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="Society">Society</button>
+        <button class="filter-btn" data-category="Life">Life</button>
+        <button class="filter-btn" data-category="Photography">Photography</button>
+        <button class="filter-btn" data-category="Tech">Tech</button>
+      </div>
+
+      <div class="articles" data-aos="zoom-in" data-aos-delay="200">
+        <div class="art" data-category="Society">
+          <img src="img/b1.jpg" alt="">
+          <h3>Feminism and Society</h3>
+          <p>A great research based on public opinion.</p>
+          <a href="#" class="readmore">Read More</a>
+        </div>
+        <div class="art" data-category="Life">
+          <img src="img/b2.jpg" alt="">
+          <h3>Everyday Life</h3>
+          <p>Diversity in the lives of people uncovered.</p>
+          <a href="#" class="readmore">Read More</a>
+        </div>
+        <div class="art" data-category="Photography">
+          <img src="img/b3.jpg" alt="">
+          <h3>Photography Guide</h3>
+          <p>A guide to mastering a creative field.</p>
+          <a href="#" class="readmore">Read More</a>
+        </div>
+        <div class="art" data-category="Tech">
+          <img src="img/b4.jpeg" alt="">
+          <h3>How AI is Changing Media</h3>
+          <p>Exploring artificial intelligence in journalism.</p>
+          <a href="#" class="readmore">Read More</a>
+        </div>
+        <div class="art" data-category="Life">
+          <img src="img/b5.jpeg" alt="">
+          <h3>Minimalist Living</h3>
+          <p>Tips to simplify your lifestyle and reduce stress.</p>
+          <a href="#" class="readmore">Read More</a>
+        </div>
+        <div class="art" data-category="Photography">
+          <img src="img/b6.jpeg" alt="">
+          <h3>Best Photo Editing Apps</h3>
+          <p>Top free & paid apps to make your photos shine.</p>
+          <a href="#" class="readmore">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" data-aos="fade-left">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search..." />
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filters" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="Society">Society</button>
+        <button class="filter-btn" data-category="Life">Life</button>
+        <button class="filter-btn" data-category="Photography">Photography</button>
+        <button class="filter-btn" data-category="Tech">Tech</button>
+      </div>
+
+      <div class="sidebar-section">
+        <h4>Recent Posts</h4>
+        <ul>
+          <li><a href="">How AI is changing media</a></li>
+          <li><a href="">Tips for Minimalist Living</a></li>
+          <li><a href="">Best Photo Editing Apps</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h4>Follow Us</h4>
+        <div class="social">
+          <a href="#">Twitter</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact" data-aos="fade-up">
+    <div class="footer-content">
+      <div>
+        <h4>Contact</h4>
+        <p>waleedomer27@gmail.com</p>
+        <p>+92 333 4821214</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>WebBlog</h4>
+        <p>&copy; 2025 WebBlog. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dark Mode Toggle -->
+  <button class="dark" id="darkToggle">🌙 Dark Mode</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
